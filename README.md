@@ -4,14 +4,37 @@
 
 <!-- ANIMATED BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00BCD4,50:06B6D4,100:0097A7&height=260&section=header&text=404ghosts&fontSize=80&fontColor=ffffff&animation=twinkling&fontAlignY=65&desc=Ghost+in+the+Machine&descAlignY=85&descSize=20" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:006b2e,100:00b33c&height=260&section=header&text=404ghosts&fontSize=80&fontColor=ffffff&animation=twinkling&fontAlignY=65&desc=Ghost+in+the+Machine&descAlignY=85&descSize=20" width="100%"/>
 </div>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=600&lines=Full-Stack+Engineer;Learning+Rust%2C+WebAssembly+and+LLMs;Open+to+collabs+and+open+source;My+code+works.+Don't+touch+it." alt="Full-Stack Engineer, learning Rust, WebAssembly and LLMs, open to collabs"/>
+
+<p><b>404ghosts is a full-stack engineer's profile showing developers and potential collaborators what I build with (TypeScript, React, Node and APIs) and how to reach me.</b></p>
+
+<p>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Quick_Start-00FF41?style=flat-square&logoColor=black" alt="Quick start"/></a>
+  <a href="#-tech_stacksh---full"><img src="https://img.shields.io/badge/Tech_Stack-161b22?style=flat-square" alt="Tech stack"/></a>
+  <a href="#-netstat---social"><img src="https://img.shields.io/badge/Contact-161b22?style=flat-square" alt="Contact"/></a>
+</p>
+
+</div>
+
+## Quick start
+
+Want to use this profile as a starting point? Clone it:
+
+```bash
+git clone https://github.com/404ghosts/404ghosts.git
+```
 
 ---
 
 
-<!-- FIXED HEADER — uses image-based typing SVG instead of broken ASCII -->
-<!--  GHOST ASCII BANNER  -->
+<details>
+<summary><code>&gt; reveal ghost.ascii</code></summary>
+
 ```
                 ██╗  ██╗ ██████╗ ██╗  ██╗  ██████╗ ██╗  ██╗ ██████╗ ███████╗████████╗███████╗
                 ██║  ██║██╔═══██╗██║  ██║ ██╔════╝ ██║  ██║██╔═══██╗██╔════╝╚══██╔══╝██╔════╝
@@ -20,8 +43,11 @@
                      ██║╚██████╔╝     ██║ ╚██████╔╝██║  ██║╚██████╔╝███████║   ██║   ███████║ 
                      ╚═╝ ╚═════╝      ╚═╝  ╚═════╝ ╚═╝  ╚═╝ ╚═════╝╚══════╝    ╚═╝   ╚══════╝
 ```
- 
- 
+
+</details>
+
+---
+
 ## `> whoami`
 
 <img align="right" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
@@ -78,105 +104,94 @@ print(ghost.greet())
 
 ## `> ./tech_stack.sh --full`
 
----
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js" width="42" height="42" title="JavaScript"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=ts" width="42" height="42" title="TypeScript"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=py" width="42" height="42" title="Python"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=rust" width="42" height="42" title="Rust"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=cpp" width="42" height="42" title="C++"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=go" width="42" height="42" title="Go"/>&nbsp;&nbsp;
-  <img src="https://davidhwilliams.github.io/skill-icons-plus/icons/Bash-Dark.svg" width="42" height="42" title="Bash"/>&nbsp;&nbsp;
+<div align="center">
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td>
+  <img src="https://skillicons.dev/icons?i=js" width="42" height="42" title="JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=ts" width="42" height="42" title="TypeScript"/>
+  <img src="https://skillicons.dev/icons?i=py" width="42" height="42" title="Python"/>
+  <img src="https://skillicons.dev/icons?i=rust" width="42" height="42" title="Rust"/>
+  <img src="https://skillicons.dev/icons?i=cpp" width="42" height="42" title="C++"/>
+  <img src="https://skillicons.dev/icons?i=go" width="42" height="42" title="Go"/>
+  <img src="https://davidhwilliams.github.io/skill-icons-plus/icons/Bash-Dark.svg" width="42" height="42" title="Bash"/>
   <img src="https://davidhwilliams.github.io/skill-icons-plus/icons/Lua-Dark.svg" width="42" height="42" title="Lua"/>
-</p>
-
----
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react" width="42" height="42" title="React"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=nextjs" width="42" height="42" title="Next.js"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=tailwind" width="42" height="42" title="Tailwind CSS"/>&nbsp;&nbsp;
-  <img src="https://davidhwilliams.github.io/skill-icons-plus/icons/ThreeJS-Dark.svg" width="42" height="42" title="Three.js"/>&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/framermotion/framermotion-original.svg" width="42" height="42" title="Framer Motion" style="background:#0055FF;border-radius:8px;padding:4px;box-sizing:border-box;"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=vite" width="42" height="42" title="Vite"/>&nbsp;&nbsp;
+</td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td>
+  <img src="https://skillicons.dev/icons?i=react" width="42" height="42" title="React"/>
+  <img src="https://skillicons.dev/icons?i=nextjs" width="42" height="42" title="Next.js"/>
+  <img src="https://skillicons.dev/icons?i=tailwind" width="42" height="42" title="Tailwind CSS"/>
+  <img src="https://davidhwilliams.github.io/skill-icons-plus/icons/ThreeJS-Dark.svg" width="42" height="42" title="Three.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/framermotion/framermotion-original.svg" width="42" height="42" title="Framer Motion"/>
+  <img src="https://skillicons.dev/icons?i=vite" width="42" height="42" title="Vite"/>
   <img src="https://skillicons.dev/icons?i=redux" width="42" height="42" title="Redux"/>
-</p>
-
----
-
-### Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs" width="42" height="42" title="Node.js"/>&nbsp;&nbsp;
-  <img src="https://davidhwilliams.github.io/skill-icons-plus/icons/ExpressJS-Dark.svg" width="42" height="42" title="Express"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=fastapi" width="42" height="42" title="FastAPI"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=graphql" width="42" height="42" title="GraphQL"/>&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg" width="42" height="42" title="Socket.io" style="background:#white;border-radius:8px;padding:4px;filter:invert(1);box-sizing:border-box;"/>&nbsp;&nbsp;
+</td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td>
+  <img src="https://skillicons.dev/icons?i=nodejs" width="42" height="42" title="Node.js"/>
+  <img src="https://davidhwilliams.github.io/skill-icons-plus/icons/ExpressJS-Dark.svg" width="42" height="42" title="Express"/>
+  <img src="https://skillicons.dev/icons?i=fastapi" width="42" height="42" title="FastAPI"/>
+  <img src="https://skillicons.dev/icons?i=graphql" width="42" height="42" title="GraphQL"/>
+  <img src="https://cdn.simpleicons.org/socketdotio/00FF41" width="42" height="42" title="Socket.io"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trpc/trpc-original.svg" width="42" height="42" title="tRPC"/>
-</p>
-
----
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres" width="42" height="42" title="PostgreSQL"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=mongodb" width="42" height="42" title="MongoDB"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=redis" width="42" height="42" title="Redis"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=sqlite" width="42" height="42" title="SQLite"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=supabase" width="42" height="42" title="Supabase"/>&nbsp;&nbsp;
+</td>
+</tr>
+<tr>
+<td><b>Databases</b></td>
+<td>
+  <img src="https://skillicons.dev/icons?i=postgres" width="42" height="42" title="PostgreSQL"/>
+  <img src="https://skillicons.dev/icons?i=mongodb" width="42" height="42" title="MongoDB"/>
+  <img src="https://skillicons.dev/icons?i=redis" width="42" height="42" title="Redis"/>
+  <img src="https://skillicons.dev/icons?i=sqlite" width="42" height="42" title="SQLite"/>
+  <img src="https://skillicons.dev/icons?i=supabase" width="42" height="42" title="Supabase"/>
   <img src="https://skillicons.dev/icons?i=prisma" width="42" height="42" title="Prisma"/>
-</p>
-
----
-
-### DevOps & Cloud
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker" width="42" height="42" title="Docker"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=kubernetes" width="42" height="42" title="Kubernetes"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=githubactions" width="42" height="42" title="GitHub Actions"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=aws" width="42" height="42" title="AWS"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=vercel" width="42" height="42" title="Vercel"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=cloudflare" width="42" height="42" title="Cloudflare"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=nginx" width="42" height="42" title="Nginx"/>&nbsp;&nbsp;
+</td>
+</tr>
+<tr>
+<td><b>DevOps & Cloud</b></td>
+<td>
+  <img src="https://skillicons.dev/icons?i=docker" width="42" height="42" title="Docker"/>
+  <img src="https://skillicons.dev/icons?i=kubernetes" width="42" height="42" title="Kubernetes"/>
+  <img src="https://skillicons.dev/icons?i=githubactions" width="42" height="42" title="GitHub Actions"/>
+  <img src="https://skillicons.dev/icons?i=aws" width="42" height="42" title="AWS"/>
+  <img src="https://skillicons.dev/icons?i=vercel" width="42" height="42" title="Vercel"/>
+  <img src="https://skillicons.dev/icons?i=cloudflare" width="42" height="42" title="Cloudflare"/>
+  <img src="https://skillicons.dev/icons?i=nginx" width="42" height="42" title="Nginx"/>
   <img src="https://skillicons.dev/icons?i=linux" width="42" height="42" title="Linux"/>
-</p>
-
----
-
-### Dev Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=neovim" width="42" height="42" title="Neovim"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=vscode" width="42" height="42" title="VS Code"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=git" width="42" height="42" title="Git"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=postman" width="42" height="42" title="Postman"/>&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=figma" width="42" height="42" title="Figma"/>&nbsp;&nbsp;
-  <img src="https://davidhwilliams.github.io/skill-icons-plus/icons/Obsidian-Dark.svg" width="42" height="42" title="Obsidian"/>&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eslint/eslint-plain.svg" width="42" height="42" title="ESLint"/>&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/prettier/F7B93E" width="42" height="42" title="Prettier"/>&nbsp;&nbsp;
-  <img src="https://davidhwilliams.github.io/skill-icons-plus/icons/Pnpm-Dark.svg" width="42" height="42" title="pnpm"/>&nbsp;&nbsp;
+</td>
+</tr>
+<tr>
+<td><b>Dev Tools</b></td>
+<td>
+  <img src="https://skillicons.dev/icons?i=neovim" width="42" height="42" title="Neovim"/>
+  <img src="https://skillicons.dev/icons?i=vscode" width="42" height="42" title="VS Code"/>
+  <img src="https://skillicons.dev/icons?i=git" width="42" height="42" title="Git"/>
+  <img src="https://skillicons.dev/icons?i=postman" width="42" height="42" title="Postman"/>
+  <img src="https://skillicons.dev/icons?i=figma" width="42" height="42" title="Figma"/>
+  <img src="https://davidhwilliams.github.io/skill-icons-plus/icons/Obsidian-Dark.svg" width="42" height="42" title="Obsidian"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eslint/eslint-plain.svg" width="42" height="42" title="ESLint"/>
+  <img src="https://cdn.simpleicons.org/prettier/F7B93E" width="42" height="42" title="Prettier"/>
+  <img src="https://davidhwilliams.github.io/skill-icons-plus/icons/Pnpm-Dark.svg" width="42" height="42" title="pnpm"/>
   <img src="https://skillicons.dev/icons?i=webpack" width="42" height="42" title="Webpack"/>
-</p>
-
----
-
-
-### Testing
-
-<p>
-  <img src="https://skillicons.dev/icons?i=jest" width="42" height="42" title="Jest"/>&nbsp;&nbsp;
-  <img src="https://davidhwilliams.github.io/skill-icons-plus/icons/Vitest-Dark.svg" width="42" height="42" title="Vitest"/>&nbsp;&nbsp;
-  <img src="https://davidhwilliams.github.io/skill-icons-plus/icons/Cypress-Dark.svg" width="42" height="42" title="Cypress"/>&nbsp;&nbsp;
+</td>
+</tr>
+<tr>
+<td><b>Testing</b></td>
+<td>
+  <img src="https://skillicons.dev/icons?i=jest" width="42" height="42" title="Jest"/>
+  <img src="https://davidhwilliams.github.io/skill-icons-plus/icons/Vitest-Dark.svg" width="42" height="42" title="Vitest"/>
+  <img src="https://davidhwilliams.github.io/skill-icons-plus/icons/Cypress-Dark.svg" width="42" height="42" title="Cypress"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="42" height="42" title="Playwright"/>
-</p>
-
+</td>
+</tr>
+</table>
+</div>
 
 ---
 
@@ -316,7 +331,7 @@ PID    USER        %CPU  %MEM  STAT  COMMAND
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/404ghosts)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/404ghosts)
 [![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://hackerrank.com/404ghosts)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/404ghosts)
 [![CodePen](https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/404ghosts)
@@ -348,6 +363,6 @@ PID    USER        %CPU  %MEM  STAT  COMMAND
 // ghost was here. drop a ⭐ if you survived.
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00FF41&height=120&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b33c,100:0d1117&height=120&section=footer&animation=twinkling" width="100%"/>
 
 </div>
