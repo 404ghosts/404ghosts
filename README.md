@@ -14,7 +14,6 @@
 <p><b>404ghosts is a full-stack engineer's profile showing developers and potential collaborators what I build with (TypeScript, React, Node and APIs) and how to reach me.</b></p>
 
 <p>
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Quick_Start-00FF41?style=flat-square&logoColor=black" alt="Quick start"/></a>
   <a href="#-tech_stacksh---full"><img src="https://img.shields.io/badge/Tech_Stack-161b22?style=flat-square" alt="Tech stack"/></a>
   <a href="#-netstat---social"><img src="https://img.shields.io/badge/Contact-161b22?style=flat-square" alt="Contact"/></a>
 </p>
